@@ -1,3 +1,4 @@
 {
- "failing": false
+ "failing": true,
+ "detail": "Could not read the call sign list: browser render: Error"
 }
