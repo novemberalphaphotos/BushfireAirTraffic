@@ -1,3 +1,4 @@
 {
- "failing": false
+ "failing": true,
+ "detail": "Parsed only 0 rows (had 861). Nothing was updated. Page: 259228 bytes, 0 tables, 0 rows; starts: '<!DOCTYPE html><html lang=\"en\" data-site=\"site_nafc\"><head> <meta charset=\"utf-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-'"
 }
